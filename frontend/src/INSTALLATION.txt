@@ -1,0 +1,54 @@
+VÉLUNE SHOP PAGE — INSTALLATION
+
+1. Copy Shop.jsx into:
+   frontend/src/Shop.jsx
+
+2. Copy shop.css into:
+   frontend/src/shop.css
+
+3. Copy every image from this ZIP's assets folder into:
+   frontend/src/assets/
+
+   Keep the filenames exactly:
+   anua3.webp
+   centell4.webp
+   cerave2.webp
+   kamelia3.webp
+   medicube3.webp
+   ordinary5.webp
+   pixi1.webp
+   login.webp
+
+4. In frontend/src/App.jsx:
+   Add this import near the other imports:
+     import Shop from "./Shop";
+
+   Add this route check before the normal home-page return:
+     if (window.location.pathname === "/shop" ||
+         window.location.pathname === "/shop/") {
+       return <Shop />;
+     }
+
+   Keep your existing OurStory route check.
+
+5. Change the Shop navigation link in App.jsx from the home-page anchor:
+     <a href="#shop">Shop</a>
+   to:
+     <a href="/shop">Shop</a>
+
+   Change the Shop All footer link to href="/shop" as well.
+
+6. In OurStory.jsx, change its Shop navigation link to href="/shop" if it currently points to a local anchor.
+
+7. Run the project from frontend:
+     npm run dev
+
+   Open:
+     http://localhost:5173/shop
+
+IMPORTANT NOTES
+- The Shop page uses the same global navigation/footer class names and theme variables from your existing index.css.
+- The listed prices and offer labels are sample content. Update them to your actual product prices and promotions.
+- Login/register currently demonstrates the UI and front-end flow only. It does not create secure accounts or verify passwords. Connect the form to your PHP/Flask/API backend before using real customer accounts.
+- The cart currently works in page state only and is not saved to a database.
+- No existing Home page sections need to be replaced.

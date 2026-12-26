@@ -1,0 +1,266 @@
+/* VÉLUNE Our Story page - scoped styles; keeps the existing home-page theme */
+.our-story-page {
+  --story-cream: #f7f3ed;
+  --story-paper: #fffdfa;
+  --story-brown: #806a57;
+  --story-ink: #29251f;
+  --story-muted: #82786f;
+  color: var(--story-ink);
+}
+
+.our-story-page .story-hero-banner {
+  position: relative;
+  min-height: clamp(390px, 48vw, 620px);
+  overflow: hidden;
+  background: #b99b80;
+}
+.our-story-page .story-hero-banner > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+.our-story-page .story-hero-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(35, 27, 21, .58), rgba(35, 27, 21, .12) 68%, rgba(35, 27, 21, .04));
+}
+.our-story-page .story-hero-text {
+  position: relative;
+  z-index: 1;
+  width: min(1180px, 86%);
+  min-height: clamp(390px, 48vw, 620px);
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  color: #fffaf4;
+}
+.our-story-page .story-hero-text .eyebrow { color: rgba(255,250,244,.82); }
+.our-story-page .story-hero-text h1 {
+  margin: 18px 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(3rem, 6.4vw, 6.4rem);
+  font-weight: 400;
+  line-height: .98;
+  letter-spacing: -.045em;
+}
+.our-story-page .story-hero-text h1 em,
+.our-story-page h2 em { font-weight: 400; }
+.our-story-page .story-hero-text > p:last-child {
+  max-width: 440px;
+  font-size: 15px;
+  line-height: 1.8;
+  letter-spacing: .025em;
+}
+
+.our-story-page .our-story-intro {
+  padding: clamp(65px, 8vw, 105px) max(7%, calc((100% - 1180px) / 2));
+  background: var(--story-paper);
+}
+.our-story-page .story-intro-heading { text-align: center; margin-bottom: 46px; }
+.our-story-page .story-intro-heading h2,
+.our-story-page .story-values-heading h2,
+.our-story-page .ritual-copy h2,
+.our-story-page .story-closing h2 {
+  margin: 8px 0 12px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.5rem, 4.2vw, 4.4rem);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -.035em;
+}
+.our-story-page .story-heading-line {
+  display: block;
+  width: 76px;
+  height: 1px;
+  margin: 16px auto 0;
+  background: var(--story-brown);
+}
+.our-story-page .story-intro-content {
+  display: grid;
+  grid-template-columns: minmax(280px, .9fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: clamp(35px, 6vw, 85px);
+}
+.our-story-page .story-intro-copy { max-width: 490px; }
+.our-story-page .story-intro-copy p {
+  color: var(--story-muted);
+  font-size: 14px;
+  line-height: 1.95;
+  margin: 0 0 17px;
+}
+.our-story-page .story-intro-copy .story-quote {
+  color: var(--story-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.35rem, 2vw, 1.8rem);
+  line-height: 1.45;
+  margin-bottom: 22px;
+}
+.our-story-page .story-intro-copy .button { margin-top: 14px; }
+.our-story-page .story-intro-gallery {
+  display: grid;
+  grid-template-columns: .82fr 1fr .82fr;
+  align-items: center;
+  gap: 13px;
+}
+.our-story-page .intro-photo {
+  display: block;
+  width: 100%;
+  height: clamp(220px, 27vw, 350px);
+  object-fit: cover;
+  border-radius: 2px;
+}
+.our-story-page .intro-photo-one { object-position: 52% center; }
+.our-story-page .intro-photo-two { height: clamp(260px, 32vw, 410px); }
+.our-story-page .intro-photo-three { object-position: 52% center; }
+
+.our-story-page .story-values-section {
+  position: relative;
+  padding: clamp(70px, 8vw, 105px) 7% 85px;
+  background: linear-gradient(135deg, #f3e9dc 0%, #f5f0e8 52%, #e9e4d9 100%);
+  text-align: center;
+}
+.our-story-page .story-values-heading { margin-bottom: 32px; }
+.our-story-page .story-values-heading h2 { color: var(--story-ink); }
+.our-story-page .story-values-ribbon {
+  position: relative;
+  z-index: 2;
+  width: min(920px, 90%);
+  margin: 0 auto -34px;
+  padding: 27px 34px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  background: var(--story-brown);
+  color: #fffaf4;
+  border-radius: 12px;
+}
+.our-story-page .story-values-ribbon > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.our-story-page .story-values-ribbon svg { width: 23px; height: 23px; stroke-width: 1.4; }
+.our-story-page .story-values-ribbon span {
+  font-size: 11px;
+  line-height: 1.5;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.our-story-page .story-mission-card {
+  width: min(1050px, 94%);
+  min-height: 235px;
+  margin: 0 auto;
+  padding: 78px clamp(25px, 6vw, 75px) 45px;
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  align-items: center;
+  gap: clamp(25px, 5vw, 65px);
+  background: rgba(255,253,250,.94);
+  border-radius: 14px;
+  text-align: left;
+}
+.our-story-page .mission-title { display: flex; align-items: center; gap: 12px; }
+.our-story-page .mission-title svg { color: var(--story-brown); width: 22px; height: 22px; }
+.our-story-page .mission-title h3 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 500;
+}
+.our-story-page .story-mission-card article p {
+  max-width: 410px;
+  margin: 16px 0 0 34px;
+  color: var(--story-muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+.our-story-page .mission-divider { display: block; height: 110px; background: #d8cec2; }
+
+.our-story-page .story-ritual-section {
+  padding: clamp(75px, 9vw, 120px) max(7%, calc((100% - 1180px) / 2));
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  align-items: center;
+  gap: clamp(40px, 7vw, 95px);
+  background: var(--story-paper);
+}
+.our-story-page .ritual-copy h2 { margin: 12px 0 20px; }
+.our-story-page .ritual-copy > p:not(.eyebrow) {
+  max-width: 420px;
+  color: var(--story-muted);
+  font-size: 14px;
+  line-height: 1.95;
+  margin-bottom: 26px;
+}
+.our-story-page .ritual-image-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  align-items: stretch;
+}
+.our-story-page .ritual-image-grid img {
+  width: 100%;
+  height: clamp(190px, 24vw, 300px);
+  display: block;
+  object-fit: cover;
+}
+.our-story-page .ritual-image-grid img:nth-child(2),
+.our-story-page .ritual-image-grid img:nth-child(3) { object-position: center 35%; }
+
+.our-story-page .story-closing {
+  padding: 80px 20px 88px;
+  text-align: center;
+  color: #fffaf4;
+  background: #806a57;
+}
+.our-story-page .story-closing .eyebrow { color: rgba(255,250,244,.75); }
+.our-story-page .story-closing h2 { margin: 12px 0 26px; }
+.our-story-page .story-closing .button { display: inline-flex; }
+
+.our-story-page .site-header .main-nav a.active { color: var(--story-brown); }
+.our-story-page .header-actions { display: flex; align-items: center; gap: 18px; }
+.our-story-page .header-cart-icon { position: relative; }
+.our-story-page .story-user-icon,
+.our-story-page .story-bag-icon {
+  font-style: normal;
+  font-size: 21px;
+  line-height: 1;
+}
+
+@media (max-width: 760px) {
+  .our-story-page .story-hero-banner,
+  .our-story-page .story-hero-text { min-height: 440px; }
+  .our-story-page .story-hero-banner > img { object-position: 48% center; }
+  .our-story-page .story-hero-shade { background: linear-gradient(90deg, rgba(35,27,21,.58), rgba(35,27,21,.18)); }
+  .our-story-page .story-intro-content,
+  .our-story-page .story-ritual-section { grid-template-columns: 1fr; }
+  .our-story-page .story-intro-copy { max-width: none; }
+  .our-story-page .story-intro-gallery { gap: 8px; }
+  .our-story-page .intro-photo { height: 220px; }
+  .our-story-page .intro-photo-two { height: 260px; }
+  .our-story-page .story-values-ribbon { width: 100%; padding: 22px 12px; gap: 10px; }
+  .our-story-page .story-values-ribbon span { font-size: 9px; }
+  .our-story-page .story-mission-card {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 70px 25px 35px;
+  }
+  .our-story-page .mission-divider { width: 100%; height: 1px; }
+  .our-story-page .story-mission-card article p { margin-left: 0; }
+  .our-story-page .ritual-image-grid img { height: 210px; }
+  .our-story-page .site-header { gap: 12px; }
+}
+@media (max-width: 480px) {
+  .our-story-page .story-hero-text { width: 88%; }
+  .our-story-page .story-intro-gallery { grid-template-columns: 1fr 1fr; }
+  .our-story-page .intro-photo { height: 190px; }
+  .our-story-page .intro-photo-three { display: none; }
+  .our-story-page .story-values-ribbon { grid-template-columns: repeat(2, 1fr); }
+  .our-story-page .ritual-image-grid { gap: 8px; }
+  .our-story-page .ritual-image-grid img { height: 170px; }
+}
